@@ -550,6 +550,56 @@ body.enh-bar-on{padding-bottom:80px}
  html{scroll-behavior:auto}
 }
 </style>
+<style id="fix-pack">
+/* ===== Live-check fixes: sticky bar, cookie strip, counters, cart drawer ===== */
+/* 1. Sticky cart bar: reserve its full height (+ cookie strip) below the page
+      so no content ever hides underneath it, and anchor jumps land clear. */
+body.enh-bar-on{padding-bottom:calc(104px + var(--enh-cookie-h))}
+html:has(body.enh-bar-on){scroll-padding-bottom:calc(120px + var(--enh-cookie-h))}
+.enh-bar{max-height:88px}
+/* 2. Cookie strip: slim, buttons fully visible, radial + and bars offset above it. */
+#cookieStrip{overflow:visible}
+#cookieStrip .cookie-in{padding:8px var(--gutter);gap:10px 14px;font-size:.85rem;line-height:1.35}
+.cookie-btns{flex:none;align-items:center}
+.cookie-btns .btn{min-height:36px;padding:6px 16px;font-size:.85rem;white-space:nowrap;box-shadow:none}
+.radial{bottom:calc(20px + var(--enh-cookie-h));transition:bottom .35s ease}
+#toasts{bottom:calc(18px + var(--enh-cookie-h))}
+/* 3. Counters: tabular figures with breathing room so glyphs never touch. */
+.stat b{letter-spacing:.04em;font-variant-numeric:tabular-nums;white-space:nowrap}
+.stat b [data-count]{display:inline-block;min-width:1.15ch;text-align:right;padding-right:.05em}
+/* 4. Cart drawer: true full height, scrollable body, compact rows and footer. */
+.drawer{height:100dvh;max-height:100dvh}
+.drawer-head{flex:none;padding:14px 18px}
+.enh-ship{flex:none;padding:10px 18px 2px}
+.drawer-body{flex:1 1 auto;min-height:0;overflow-y:auto;overscroll-behavior:contain;padding:6px 18px 12px;scrollbar-width:thin}
+.cart-item{gap:11px;padding:10px 0;align-items:flex-start}
+.cart-item img{width:58px;height:58px;flex:none}
+.cart-item h4{font-size:.94rem}
+.qty button{width:30px;height:30px}
+.drawer-foot{flex:none;padding:12px 18px calc(12px + env(safe-area-inset-bottom,0px));gap:8px}
+.drawer-foot .summary-line{padding:5px 0}
+.drawer-foot .btn{min-height:44px;padding:10px 20px}
+@media (max-height:560px){
+ .cookie-in{flex-wrap:nowrap}
+ #cookieStrip .cookie-in{padding-top:6px;padding-bottom:6px;font-size:.8rem}
+ .drawer-head{padding:10px 16px}
+ .enh-ship{padding:8px 16px 0}
+ .enh-ship p{margin-bottom:5px}
+ .cart-item{padding:8px 0}
+ .cart-item img{width:48px;height:48px}
+ .drawer-foot{padding-top:9px;gap:6px}
+ .drawer-foot .summary-line{padding:3px 0}
+ .drawer-foot .btn{min-height:40px;padding:8px 18px}
+ .drawer-foot p{display:none}
+}
+@media (max-width:560px){
+ .cookie-in{flex-wrap:nowrap}
+ #cookieStrip .cookie-in{font-size:.8rem;gap:8px}
+ .cookie-btns{gap:7px}
+ .cookie-btns .btn{padding:6px 12px}
+}
+@media (prefers-reduced-motion:reduce){.radial{transition:none}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to main content</a>
