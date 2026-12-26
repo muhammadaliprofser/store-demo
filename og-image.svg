@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#3a2d4a"/><stop offset="0.62" stop-color="#232028"/><stop offset="1" stop-color="#2a2036"/>
+</linearGradient>
+</defs>
+<rect width="1200" height="630" fill="url(#bg)"/>
+<circle cx="1050" cy="90" r="230" fill="#6b5578" opacity="0.35"/>
+<circle cx="90" cy="580" r="190" fill="#c9a24b" opacity="0.18"/>
+<rect x="90" y="96" width="92" height="92" rx="22" fill="#4a3a56"/>
+<g fill="none" stroke="#e3c47c" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" transform="translate(102,108) scale(1.1)">
+<path d="M8 8h7l6 32a5 5 0 0 0 5 4h22a5 5 0 0 0 5-4l5-22H18"/>
+<circle cx="26" cy="56" r="4" fill="#e3c47c" stroke="none"/>
+<circle cx="50" cy="56" r="4" fill="#e3c47c" stroke="none"/>
+</g>
+<text x="90" y="300" font-family="Georgia, serif" font-size="96" font-weight="bold" fill="#f2edf7">Velvet Cart</text>
+<text x="94" y="362" font-family="Arial, sans-serif" font-size="34" fill="#e3c47c" letter-spacing="6">ONLINE STORE</text>
+<text x="94" y="440" font-family="Arial, sans-serif" font-size="34" fill="#d9cde8">Fashion, electronics, home and beauty —</text>
+<text x="94" y="490" font-family="Arial, sans-serif" font-size="34" fill="#d9cde8">cash on delivery across Pakistan.</text>
+<rect x="94" y="528" width="330" height="8" rx="4" fill="#c9a24b"/>
+</svg>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://muhammadaliprofser.github.io/store-demo/sitemap.xml
